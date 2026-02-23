@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Benvenuto!</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container" id="landing">
+    <div class="card">
+      <div class="avatar" id="avatar">👋</div>
+      <h1>Ciao!</h1>
+      <p class="subtitle">Come ti chiami?</p>
+      <div class="input-group">
+        <input
+          type="text"
+          id="nameInput"
+          placeholder="Il tuo nome..."
+          maxlength="30"
+          autocomplete="off"
+        />
+        <button id="greetBtn">Saluta</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="container hidden" id="greeting">
+    <div class="card greeting-card">
+      <div class="confetti" id="confetti"></div>
+      <div class="avatar big" id="greetingAvatar">🎉</div>
+      <h1 id="greetingText"></h1>
+      <p class="subtitle" id="greetingSubtitle"></p>
+      <button id="resetBtn" class="secondary">Cambia nome</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
